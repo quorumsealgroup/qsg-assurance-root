@@ -7,6 +7,7 @@ Open specification and zero-dependency offline verifier for `qsg/assurance-root/
 This repository publishes the open verification standard, the standalone verifier, its tests, and the Epoch 1 public bundle. It contains no proprietary product code.
 
 - Specification: [SPEC.md](SPEC.md) and [https://verify.qsgcyber.com/spec/](https://verify.qsgcyber.com/spec/)
+- Anchoring policy: [POLICY.md](POLICY.md), [https://verify.qsgcyber.com/policy/](https://verify.qsgcyber.com/policy/), and [https://verify.qsgcyber.com/policy.json](https://verify.qsgcyber.com/policy.json)
 - Live anchors registry: [https://verify.qsgcyber.com/anchors.json](https://verify.qsgcyber.com/anchors.json)
 - Epoch 1 bundle: [anchors/assurance-root-v1.json](anchors/assurance-root-v1.json) (also [https://verify.qsgcyber.com/anchors/assurance-root-v1.json](https://verify.qsgcyber.com/anchors/assurance-root-v1.json))
 - Agent query: read-only MCP tool `qsg_get_xrpl_anchors` at [https://mcp.qsgcyber.com/mcp](https://mcp.qsgcyber.com/mcp)

@@ -154,6 +154,12 @@ The reference verifier uses Node.js built-in modules only. It has no third-party
 
 Supplying `--tx` performs one JSON-RPC `tx` request to a public XRPL endpoint (default `https://xrplcluster.com`, overridable with `--endpoint`). Supplying `--tx-json` performs no network request. Bundle-only verification performs no network request.
 
-## 11. License
+## 11. Anchoring and release governance
+
+What may be anchored, what stays off-chain, and when a new epoch is published are defined by the canonical XRPL Anchoring & Release Governance Policy (`qsg/anchoring-policy/v1`): [POLICY.md](POLICY.md), [https://verify.qsgcyber.com/policy/](https://verify.qsgcyber.com/policy/), and [https://verify.qsgcyber.com/policy.json](https://verify.qsgcyber.com/policy.json).
+
+Epoch publication is milestone-driven, never on a timer. A low epoch count on the pinned issuer is intentional release discipline, not inactivity. Starting with Epoch 2, every `qsg/assurance-root/v1` memo and bundle includes `prev_tx_hash` pointing to the prior epoch's validated XRPL transaction hash.
+
+## 12. License
 
 This specification and the reference verifier are published under the MIT License. Copyright (c) 2026 Quorum Seal Group.
