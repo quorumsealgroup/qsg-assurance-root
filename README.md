@@ -78,6 +78,8 @@ Verification recomputes the dual roots from the published leaf records, checks e
 
 It does not replace an independent review of the software itself. It lets a buyer, auditor, or automated agent confirm that a published artifact digest is the one committed in the anchored epoch, before that artifact is trusted.
 
+QSG publishes its release-signing public keys and download verification instructions at [quorumsealgroup.com/keys](https://quorumsealgroup.com/keys/).
+
 ## Zero telemetry
 
 The verifier sends no analytics and contacts no Quorum Seal Group service. The only network request it can make is an optional `tx` lookup to a public XRPL RPC when `--tx` is supplied. `--tx-json` verifies a saved transaction with no network access.
